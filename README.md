@@ -100,6 +100,14 @@ Demo photos are from [Pexels](https://www.pexels.com/) and free to use under the
 
 Names, dates and stories in the demo are fictional.
 
+## Preview images
+
+`images/screenshot.png` is a 1280×840 capture of the demo home page.
+`images/thumb.png` is the 704×576 catalogue thumbnail (11:9): the whole
+screenshot scaled to 704 px wide, with the remaining height filled with the page
+background, so nothing is cropped or stretched. It stays sharp on high-density
+screens when a theme directory shows it around 350 px wide.
+
 ## Changelog
 
 **1.0.0**
